@@ -1,0 +1,30 @@
+{
+    "screen": {
+        "width": 480,
+        "height": 720
+    },
+    "player": {
+        "speed": 320,
+        "fireCooldownMs": 220,
+        "maxHealth": 3,
+        "hitRadius": 18
+    },
+    "bullet": {
+        "speed": 560,
+        "radius": 4,
+        "poolSize": 40
+    },
+    "asteroid": {
+        "poolSize": 24,
+        "minRadius": 14,
+        "maxRadius": 30,
+        "minSpeed": 90,
+        "maxSpeed": 160,
+        "spawnIntervalMsStart": 900,
+        "spawnIntervalMsMin": 280,
+        "difficultyRampPerScore": 6
+    },
+    "scoring": {
+        "perKill": 10
+    }
+}
